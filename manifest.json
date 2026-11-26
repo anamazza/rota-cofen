@@ -1,0 +1,17 @@
+{
+  "name": "Rota COFEN · Advogado",
+  "short_name": "Rota COFEN",
+  "description": "Estudo para o concurso COFEN 2026, cargo Advogado: resumos, leis, mapas mentais, cartões, testes certo/errado e simulados.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F1F7F2",
+  "theme_color": "#0A213D",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

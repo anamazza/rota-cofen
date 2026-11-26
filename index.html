@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rota COFEN · Advogado</title>
+<meta name="description" content="App de estudo para o concurso COFEN 2026, cargo Advogado (Instituto Quadrix). Resumos, leis, mapas mentais, cartões, testes certo/errado e simulados.">
+<meta name="theme-color" content="#0A213D">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Rota COFEN">
+<link rel="stylesheet" href="styles.css">
+<script>window.ROTA={blocks:[],add:function(b){this.blocks.push(b);}};</script>
+</head>
+<body>
+<header class="app"><div class="wrap">
+  <div class="brand">Rota COFEN<small>Advogado · prova 28/02/2027</small></div>
+  <div class="sp"></div>
+  <span class="pill num" id="hdDays" title="dias para a prova"></span>
+  <button class="iconbtn" id="themeBtn" onclick="toggleTheme()" title="Alternar tema claro/escuro" aria-label="Alternar tema">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+  </button>
+</div></header>
+
+<main class="wrap">
+  <!-- HOJE -->
+  <section class="scr on" id="scr-hoje">
+    <div class="hero"><div class="days num" id="hDays">—</div><div class="lbl" id="hLbl">dias para a prova · 28/02/2027</div></div>
+    <div id="hWarn"></div>
+    <div class="pipe" id="hPipe"></div>
+    <div class="card" id="hSemana" style="margin-top:14px"></div>
+    <div class="card" id="hProva"></div>
+    <div class="card"><h3>Cronograma até a prova</h3><div style="overflow-x:auto"><table id="hTbl"></table></div></div>
+    <div class="card" id="hDatas"></div>
+    <p class="mut num" id="appVer" style="text-align:center;margin:18px 0 4px;font-size:11.5px;letter-spacing:.04em"></p>
+  </section>
+
+  <!-- LER -->
+  <section class="scr" id="scr-ler">
+    <div id="lerList">
+      <h2>Ler</h2>
+      <input class="search" id="q" placeholder="Buscar nos resumos (mín. 3 letras)…" oninput="doSearch()" aria-label="Buscar nos resumos">
+      <div id="qRes"></div>
+      <div class="flex" style="margin-bottom:10px">
+        <button class="tchip on" id="lerModoR" onclick="setLerMode('rsm')">⚡ Resumos por bloco</button>
+        <button class="tchip" id="lerModoL" onclick="setLerMode('leis')">§ Leis na íntegra</button>
+      </div>
+      <div id="lerRows"></div>
+    </div>
+    <div id="lerView" style="display:none">
+      <div class="rdhead"><div class="flex">
+        <button class="btn sm" onclick="closeView()" aria-label="Voltar">←</button>
+        <select id="secSel" onchange="jumpSec()" aria-label="Ir para a seção"></select>
+        <input id="artGo" placeholder="art." inputmode="numeric" style="display:none;max-width:70px;flex:0 0 70px" onkeydown="if(event.key==='Enter')goArt()" aria-label="Ir para o artigo">
+        <button class="btn sm num" onclick="fontSz(-1)" aria-label="Diminuir letra">A−</button>
+        <button class="btn sm num" onclick="fontSz(1)" aria-label="Aumentar letra">A+</button>
+      </div></div>
+      <article class="reader" id="rd"></article>
+    </div>
+  </section>
+
+  <!-- MAPAS -->
+  <section class="scr" id="scr-mapas">
+    <h2>Mapas mentais</h2>
+    <p class="mut" style="margin-top:-6px">Toque para expandir. Filtre por bloco do edital.</p>
+    <div class="flex" id="mapFiltro" style="margin-bottom:12px"></div>
+    <div id="mapList"></div>
+  </section>
+
+  <!-- CARTÕES -->
+  <section class="scr" id="scr-cartoes">
+    <h2>Cartões de memorização</h2>
+    <div id="fcHome"></div>
+    <div id="fcRun" style="display:none"></div>
+  </section>
+
+  <!-- TESTES -->
+  <section class="scr" id="scr-testes">
+    <h2>Testes</h2>
+    <div class="flex" style="margin-bottom:12px">
+      <button class="tchip on" id="tModoO" onclick="setTesteMode('obj')">Itens certo/errado</button>
+      <button class="tchip" id="tModoD" onclick="setTesteMode('disc')">Discursiva</button>
+    </div>
+    <div id="tObj">
+      <div class="card" id="qzCfg"></div>
+      <div class="card" id="qzRun" style="display:none"></div>
+      <div class="card" id="qzStats" style="display:none"></div>
+    </div>
+    <div id="tDisc" style="display:none"></div>
+  </section>
+
+  <!-- SIMULADO -->
+  <section class="scr" id="scr-sim">
+    <h2>Simulados</h2>
+    <div id="simHome"></div>
+    <div id="simRun" style="display:none"></div>
+    <div id="simRes" style="display:none"></div>
+  </section>
+</main>
+
+<nav class="tab" aria-label="Navegação"><div class="wrap">
+  <button class="on" data-s="hoje" onclick="go('hoje')" aria-label="Hoje"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/></svg>Hoje</button>
+  <button data-s="ler" onclick="go('ler')" aria-label="Ler"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7a3 3 0 0 0-3-3H3v13h6a3 3 0 0 1 3 3z"/><path d="M12 7a3 3 0 0 1 3-3h6v13h-6a3 3 0 0 0-3 3z"/></svg>Ler</button>
+  <button data-s="mapas" onclick="go('mapas')" aria-label="Mapas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="12" r="2.5"/><circle cx="18.5" cy="5" r="2.5"/><circle cx="18.5" cy="19" r="2.5"/><path d="M8 11l8-5M8 13l8 5"/></svg>Mapas</button>
+  <button data-s="cartoes" onclick="go('cartoes')" aria-label="Cartões"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="13" height="16" rx="2"/><path d="M8 3h10.5a2 2 0 0 1 2 2v13"/></svg>Cartões</button>
+  <button data-s="testes" onclick="go('testes')" aria-label="Testes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16.5 9"/></svg>Testes</button>
+  <button data-s="sim" onclick="go('sim')" aria-label="Simulado"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>Simulado</button>
+</div></nav>
+<div class="toast" id="toast" role="status"></div>
+
+<!-- conteúdo (um arquivo por bloco do edital) -->
+<script src="data/b1.js"></script>
+<script src="data/b2.js"></script>
+<script src="data/b3.js"></script>
+<script src="data/c1.js"></script>
+<script src="data/c2.js"></script>
+<script src="data/c3.js"></script>
+<script src="data/e1.js"></script>
+<script src="data/e2.js"></script>
+<script src="data/e3.js"></script>
+<script src="data/e4.js"></script>
+<script src="data/e5.js"></script>
+<script src="data/e6.js"></script>
+<script src="data/e7.js"></script>
+<script src="data/e8.js"></script>
+<script src="data/leis-index.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
