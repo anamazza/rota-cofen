@@ -32,8 +32,12 @@ Depois abra http://localhost:8765 no navegador. O service worker só funciona em
 2. `node tools/validate.js` (zero erros).
 3. `python -P tools/build_sw.py` (nova versão do cache).
 4. Em `app.js`, atualize `APP_VER` para a data da mudança.
-5. Publique de novo. Quem já instalou recebe o aviso "Nova versão disponível" ao abrir.
+5. `git add -A && git commit && git push`. Quem já instalou recebe o aviso "Nova versão disponível" ao abrir.
 
-## Publicar como PWA
+## Publicação
 
-Qualquer hospedagem estática com HTTPS serve: GitHub Pages, Cloudflare Pages, Netlify ou Vercel. Basta enviar o conteúdo da pasta `rota-cofen` (sem a `_base/`). No celular, abrir o endereço no Chrome (Android) ou Safari (iPhone) e usar "Adicionar à tela inicial".
+Repositório: https://github.com/anamazza/rota-cofen · Site (GitHub Pages, branch `main`, raiz): **https://anamazza.github.io/rota-cofen/**
+
+Para publicar uma nova versão basta `git push` na `main`; o GitHub Pages republica em cerca de um minuto. No celular, abrir o endereço no Chrome (Android) ou Safari (iPhone) e usar "Adicionar à tela inicial".
+
+A pasta `_base/` (cópia do Rota Transpetro) fica fora do repositório pelo `.gitignore`.
