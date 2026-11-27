@@ -5,7 +5,7 @@
    Sem persistência: o estado vive só enquanto a página está aberta.
    ============================================================ */
 
-var APP_VER = "26/11/2026 · versão inicial";
+var APP_VER = "27/11/2026 · 65 normas na íntegra";
 var PROVA = new Date(2027, 1, 28, 13, 0);      // 28/02/2027, turno da tarde
 var INSC_FIM = new Date(2027, 0, 11, 23, 0);    // inscrições até 11/01/2027 23h
 var PAG_FIM = new Date(2027, 0, 12, 23, 59);    // pagamento até 12/01/2027
@@ -180,11 +180,11 @@ function renderLer() {
     if (!DB.resumos.length) rows = "<p class='mut'>Nenhum resumo carregado ainda.</p>";
   } else {
     var L = (typeof LEIS_INDEX !== "undefined") ? LEIS_INDEX : {};
-    var grupos = [["Sistema Cofen e legislação específica", ["l5905", "l7498", "d94406", "l12514"]],
-      ["Constituição e controle", ["cf88", "l9868", "l9882", "l12016"]],
-      ["Administrativo e ética", ["l9784", "l14133", "l8429", "l14230", "l12527", "d7724", "l13709", "l12846", "l12813", "d1171", "l8112", "l9873", "l8443", "lcp95"]],
-      ["Civil e processo", ["lindb", "cc", "cpc", "l6830", "l11419", "d20910", "l9307", "l13146", "l10741", "l8906"]],
-      ["Trabalho", ["clt", "l13467", "l6019"]]];
+    var grupos = [["Sistema Cofen, enfermagem e saúde", ["l5905", "l7498", "d94406", "l12514", "l6839", "rc726", "rc751", "rc507", "rc564", "rc706", "l8080", "l8142"]],
+      ["Constituição, controle e remédios constitucionais", ["cf88", "l9868", "l9882", "l12016", "l13300", "l9507", "l4717", "l7347"]],
+      ["Administrativo, ética e integridade", ["l9784", "dl200", "l14133", "l13303", "l8429", "l14230", "l12527", "d7724", "l13460", "l13709", "l12846", "d11129", "l12813", "d1171", "l8112", "l9873", "l8443", "l13874", "lcp95", "d12002"]],
+      ["Civil e processo civil", ["lindb", "d9830", "cc", "cpc", "l6830", "l9289", "l10259", "l11419", "d20910", "l9307", "l13140", "l13146", "l10741", "l8906"]],
+      ["Trabalho e processo do trabalho", ["clt", "l13467", "l6019", "l8036", "l4090", "l4749", "l605", "l12506", "l11788", "l5584", "dl779"]]];
     var usados = {};
     grupos.forEach(function (g) {
       var itens = g[1].filter(function (s) { return L[s]; });
@@ -193,7 +193,7 @@ function renderLer() {
       itens.forEach(function (s) { usados[s] = 1; rows += leiRow(s, L[s]); });
     });
     Object.keys(L).forEach(function (s) { if (!usados[s]) rows += leiRow(s, L[s]); });
-    rows += "<p class='mut'>Texto compilado do Planalto, extraído automaticamente. Trechos riscados (revogados) foram omitidos; confira sempre no site oficial em caso de dúvida.</p>";
+    rows += "<p class='mut'>Textos compilados do Planalto e resoluções do site do Cofen, extraídos automaticamente. Trechos riscados (revogados) foram omitidos; confira sempre no site oficial em caso de dúvida.</p>";
   }
   $("lerRows").innerHTML = rows;
 }
@@ -276,17 +276,40 @@ function openLei(slug, voltarRsm) {
     .catch(function () { rd.innerHTML = "<p class='mut'>Não foi possível carregar o texto da lei (sem conexão?). <a href='" + esc(L.url) + "' target='_blank' rel='noopener'>Abrir no Planalto</a>.</p>"; });
 }
 function artId(ln) { var m = /^Art\.?\s*(\d+(?:\.\d{3})*)/i.exec(ln); return m ? m[1].replace(/\./g, "") : null; }
+function indexArts(c) {
+  if (c.artPick) return;
+  var serie = 0, prev = 0, cont = [0], occ = {}; // occ[a] = [{serie, n, sec}]
+  c.secs.forEach(function (s, k) { s.p.forEach(function (p) {
+    var a = artId(p); if (!a) return;
+    var n = parseInt(a, 10);
+    if (n <= prev && n <= 5) { serie++; cont.push(0); } // numeração recomeçou (novo texto dentro da mesma norma)
+    prev = n; cont[serie]++;
+    (occ[a] = occ[a] || []).push({ serie: serie, n: occ[a] ? occ[a].length + 1 : 1, sec: k });
+  }); });
+  c.artPick = {}; c.artSec = {};
+  Object.keys(occ).forEach(function (a) {
+    var best = occ[a][0]; occ[a].forEach(function (o) { if (cont[o.serie] > cont[best.serie]) best = o; });
+    c.artPick[a] = best.n; c.artSec[a] = best.sec;
+  });
+}
 function renderLeiSec() {
   var c = curLei, rd = $("rd"), html = "";
   var secs = c.paged ? [c.secs[c.sec]] : c.secs;
   var topo = "<h2 style='font-family:var(--ui);font-size:1.05em;margin:0 0 4px'>" + esc(c.nome) + "</h2><p class='mut' style='font-family:var(--ui);margin:0 0 10px'>" + (c.voltar ? "<button class='btn sm' onclick=\"openRsm('" + c.voltar + "')\">← voltar ao resumo</button> " : "") + (c.paged ? "Texto longo: navegue por seção no seletor acima ou digite o artigo." : "") + "</p>";
   html += topo;
-  secs.forEach(function (s, k) {
+  // quando a norma repete a numeração (CF + ADCT, resolução + código anexo), o id "art-N" fica com a ocorrência
+  // da sequência de artigos mais longa (texto principal da CF; código anexo nas resoluções); as outras ganham sufixo
+  indexArts(c);
+  var visto = {};
+  c.secs.forEach(function (s, k) {
     var i = c.paged ? c.sec : k;
-    html += "<h2 class='sec' id='sec" + i + "'>" + esc(s.t) + "</h2>";
+    var mostra = c.paged ? (k === c.sec) : true;
+    if (mostra) html += "<h2 class='sec' id='sec" + i + "'>" + esc(s.t) + "</h2>";
     s.p.forEach(function (p) {
       var a = artId(p);
-      if (a) html += "<p class='art' id='art-" + a + "'>" + esc(p).replace(/^(Art\.?\s*[\d.]+[ºo°]?(?:-[A-Z])?)/i, "<b class='an'>$1</b>") + "</p>";
+      if (a) { visto[a] = (visto[a] || 0) + 1; var aid = (visto[a] === c.artPick[a]) ? a : a + "-" + visto[a]; }
+      if (!mostra) return;
+      if (a) html += "<p class='art' id='art-" + aid + "'>" + esc(p).replace(/^(Art\.?\s*[\d.]+[ºo°]?(?:-[A-Z])?)/i, "<b class='an'>$1</b>") + "</p>";
       else html += "<p>" + esc(p) + "</p>";
     });
   });
@@ -303,8 +326,8 @@ function renderLeiSec() {
 function goArt() {
   var n = $("artGo").value.replace(/\D/g, ""); if (!n || !curLei) return;
   if (curLei.paged) {
-    var found = -1;
-    curLei.secs.forEach(function (s, i) { if (found < 0) s.p.forEach(function (p) { if (artId(p) === n) found = i; }); });
+    indexArts(curLei);
+    var found = (n in curLei.artSec) ? curLei.artSec[n] : -1;
     if (found < 0) { toast("Artigo " + n + " não encontrado"); return; }
     curLei.sec = found; renderLeiSec();
   }

@@ -18,7 +18,7 @@ ROTA.add({
       tit: "CF/88: art. 5º e arts. 196 a 200",
       sub: "Direitos e garantias fundamentais que incidem sobre o Sistema Cofen/Corens e a ordem constitucional da saúde",
       tags: "constituicao art 5 direitos fundamentais liberdade profissional habeas data mandado de seguranca acesso informacao saude art 196 197 198 199 200 sus diretrizes piso enfermagem ec 124 cofen coren",
-      leis: ["cf88"],
+      leis: ["cf88", "l9507", "l4717", "rc726"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>O art. 5º é a espinha dorsal dos direitos individuais e coletivos; para um advogado de conselho profissional, os incisos mais relevantes são a <b>liberdade de exercício profissional</b> condicionada às qualificações que a lei estabelecer (XIII), o acesso à informação (XXXIII), o direito de petição e certidão (XXXIV), o devido processo legal, o contraditório e a ampla defesa (LIV e LV), as ações constitucionais (LXVIII a LXXIII) e a proteção de dados (LXXIX). Os arts. 196 a 200 estruturam a saúde como <b>direito de todos e dever do Estado</b>, de relevância pública, organizada no Sistema Único de Saúde com direção única, atendimento integral e participação da comunidade, e preveem o piso nacional da enfermagem (art. 198, § 12).</p>
@@ -66,7 +66,7 @@ ROTA.add({
       tit: "Lei 5.905/1973: criação do Cofen e dos Corens",
       sub: "Natureza, composição, eleições, competências, receitas, mandatos, penalidades éticas e regime de pessoal",
       tags: "lei 5905 cofen coren autarquia criacao conselho federal regional composicao nove membros tres quintos enfermeiros mandato tres anos reeleicao competencias receitas um quarto tres quartos anuidade penas advertencia multa censura suspensao cassacao clt",
-      leis: ["l5905", "l7498", "l12514"],
+      leis: ["l5905", "l7498", "l12514", "rc726", "rc706"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>A Lei 5.905, de 12 de julho de 1973, criou o Conselho Federal de Enfermagem (Cofen) e os Conselhos Regionais (Corens), que constituem <b>em seu conjunto uma autarquia</b>, originalmente vinculada ao Ministério do Trabalho e Previdência Social (art. 1º). São órgãos disciplinadores do exercício da profissão de enfermeiro e das demais profissões dos serviços de enfermagem (art. 2º). O Cofen tem jurisdição nacional e sede na Capital da República, e a ele ficam <b>subordinados</b> os Regionais (art. 3º). A lei é curta (23 artigos) e a banca cobra literalmente: números de membros, frações das receitas, duração do mandato, competências de cada esfera e penas éticas.</p>
@@ -178,7 +178,7 @@ ROTA.add({
       tit: "Lei 14.133/2021: licitações e contratos em visão geral",
       sub: "Princípios, agentes, fases, modalidades, critérios de julgamento, contratação direta, contratos e sanções",
       tags: "lei 14133 licitacoes contratos modalidades pregao concorrencia concurso leilao dialogo competitivo criterios julgamento dispensa inexigibilidade agente de contratacao pncp fases vigencia alteracao 25 por cento sancoes cofen coren",
-      leis: ["l14133"],
+      leis: ["l14133", "rc726"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>A Lei 14.133/2021 substituiu integralmente a Lei 8.666/1993, a Lei do Pregão e o RDC a partir de 30/12/2023 e alcança a administração direta, autárquica e fundacional de todos os entes (art. 1º), portanto o Cofen e os Corens, cujo Regimento manda licitar nas modalidades da legislação geral e usar preferencialmente o pregão eletrônico para bens e serviços comuns (Res. 726/2023, arts. 62 e 63). O bloco E2 aprofunda a lei; aqui ficam as regras que a Quadrix cobra como legislação específica.</p>
@@ -230,7 +230,7 @@ ROTA.add({
       tit: "Resoluções Cofen 507/2016, 726/2023 e 751/2024",
       sub: "Código de Ética dos Empregados, Regimento Interno do Cofen e organograma institucional",
       tags: "resolucao cofen 507 codigo etica empregados publicos deveres penalidades advertencia suspensao demissao sindicancia pad prazos prescricao 726 regimento interno plenario diretoria assembleia delegados intervencao dois tercos resolucao decisao parecer normativo recurso 15 dias 751 organograma controladoria procuradoria",
-      leis: ["l5905", "clt", "l9784"],
+      leis: ["l5905", "clt", "l9784", "rc726", "rc751", "rc507"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Três atos do Plenário do Cofen fundados no art. 8º, I e IV, da Lei 5.905/1973. A <b>Resolução 507/2016</b> institui o Código de Ética dos Empregados Públicos do Sistema Cofen/Corens (deveres, penalidades, sindicância e PAD), inspirado na Lei 8.112/1990 mas aplicado a celetistas. A <b>Resolução 726/2023</b> aprova o Regimento Interno do Cofen, revogando a Resolução 421/2012; alterada pelas Resoluções 745/2024 e 762/2024. A <b>Resolução 751/2024</b> atualiza o organograma do Cofen com 63 unidades funcionais; alterada pelas Resoluções 780/2025 e 794/2025. Textos conferidos em cofen.gov.br; alterações posteriores a novembro de 2026 devem ser verificadas no site do Cofen.</p>
@@ -282,7 +282,7 @@ ROTA.add({
       tit: "Lei 8.429/1992 com a Lei 14.230/2021 (síntese)",
       sub: "O essencial para a prova de legislação específica; tratamento completo no bloco E6",
       tags: "improbidade lei 8429 lei 14230 sintese dolo tipos sancoes prescricao oito anos anpc legitimidade adi 7042 conselheiro empregado coren",
-      leis: ["l8429"],
+      leis: ["l8429", "rc507"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Este resumo é um mapa de bolso. O estudo completo, com tabela de sanções, prescrição detalhada, ANPC e jurisprudência, está no bloco E6, tema "Improbidade administrativa: Lei 8.429/1992 com a Lei 14.230/2021". Aqui ficam os dez pontos que resolvem a maioria dos itens C/E de legislação específica.</p>
@@ -348,7 +348,7 @@ ROTA.add({
       tit: "Lei 9.784/1999 (síntese)",
       sub: "O essencial para a prova de legislação específica; tratamento completo no bloco E6",
       tags: "lei 9784 sintese processo administrativo prazos recurso dez dias decadencia cinco anos direitos administrado coren processo etico subsidiaria",
-      leis: ["l9784"],
+      leis: ["l9784", "rc726"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Mapa de bolso da Lei do Processo Administrativo federal; o estudo completo está no bloco E6, tema "Processo administrativo federal: Lei 9.784/1999". Nos conselhos de enfermagem a lei incide diretamente nos processos administrativos comuns (inscrição, anuidades, licitações, pessoal) e subsidiariamente no processo ético-disciplinar e no PAD dos empregados (art. 69).</p>
@@ -381,7 +381,7 @@ ROTA.add({
       tit: "Lei 12.846/2013: anticorrupção empresarial",
       sub: "Responsabilidade objetiva da pessoa jurídica, atos lesivos, PAR, sanções administrativas e judiciais, acordo de leniência e prescrição",
       tags: "lei 12846 anticorrupcao empresarial responsabilidade objetiva pessoa juridica atos lesivos licitacao processo administrativo responsabilizacao par multa 0,1 a 20 por cento faturamento publicacao extraordinaria acordo de leniencia cgu dissolucao compulsoria prescricao cinco anos ceis cnep decreto 11129 compliance cofen coren",
-      leis: ["l12846", "l8429", "l14133"],
+      leis: ["l12846", "l8429", "l14133", "d11129"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>A Lei 12.846/2013 (Lei Anticorrupção, LAC) responsabiliza <b>objetivamente</b>, nas esferas administrativa e civil, as <b>pessoas jurídicas</b> por atos lesivos contra a administração pública nacional ou estrangeira praticados em seu interesse ou benefício, exclusivo ou não (arts. 1º e 2º). Não exige dolo ou culpa da empresa, mas a responsabilidade dos dirigentes continua subjetiva, na medida da culpabilidade (art. 3º, § 2º). Para o Sistema Cofen/Corens, a lei é a ferramenta contra a empresa que frauda a licitação de um Coren ou corrompe um fiscal: a autarquia instaura o <b>Processo Administrativo de Responsabilização (PAR)</b>, aplica multa e publicação extraordinária e pode pedir judicialmente perdimento de bens, suspensão de atividades, dissolução compulsória e proibição de incentivos. Regulamento atual: Decreto 11.129/2022.</p>

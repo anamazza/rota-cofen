@@ -122,7 +122,7 @@ ROTA.add({
       tit: "Conselhos de fiscalização profissional",
       sub: "Natureza jurídica, competências, poder de polícia, autonomia administrativa e financeira e controle pelo TCU",
       tags: "conselhos fiscalizacao profissional autarquia corporativa adi 1717 poder de policia anuidade tributo tema 540 tema 877 precatorio tcu controle lei 12514 lei 5905 competencias cofen coren oab adi 3026",
-      leis: ["cf88", "l5905", "l12514", "l7498"],
+      leis: ["cf88", "l5905", "l12514", "l7498", "l7347"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Os conselhos de fiscalização profissional são <b>autarquias federais corporativas</b>: pessoas jurídicas de direito público, criadas por lei, que exercem por delegação legal a atividade estatal de fiscalizar profissões cujo exercício a lei condiciona (CF, art. 5º, XIII, e art. 22, XVI). O STF, na <b>ADI 1.717</b>, declarou inconstitucional o art. 58 da Lei 9.649/1998, que lhes atribuía personalidade de direito privado: a fiscalização de profissões envolve poder de polícia, poder de tributar e poder de punir, atividades típicas de Estado indelegáveis a entes privados. A única exceção é a OAB, que o STF considerou serviço público independente, não autarquia (ADI 3.026).</p>
@@ -203,7 +203,7 @@ ROTA.add({
       tit: "Poderes administrativos e abuso de poder",
       sub: "Vinculado e discricionário, hierárquico, disciplinar, regulamentar e de polícia; excesso e desvio de poder",
       tags: "poderes administrativos hierarquico disciplinar regulamentar normativo poder de policia discricionario vinculado abuso de poder excesso desvio de finalidade lei 13869 mandado de seguranca",
-      leis: ["cf88", "l9784", "l5905"],
+      leis: ["cf88", "l9784", "l5905", "l4717", "l7347"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Poderes administrativos são instrumentos (poderes-deveres) conferidos à Administração para cumprir suas finalidades. Não se confundem com os Poderes do Estado (Legislativo, Executivo, Judiciário). Seu uso fora dos limites configura <b>abuso de poder</b>, em duas formas: <b>excesso de poder</b> (vício de competência: o agente atua além de suas atribuições) e <b>desvio de poder</b> ou de finalidade (vício de finalidade: o agente atua dentro da competência, mas visando fim diverso do legal). O abuso pode ser comissivo ou <b>omissivo</b> (não decidir no prazo).</p>
@@ -243,7 +243,7 @@ ROTA.add({
       tit: "Empregado público e regime dos empregados dos conselhos",
       sub: "Espécies de agentes, cargo, emprego e função; CLT com derrogações públicas; concurso obrigatório; dispensa motivada (Tema 1022 e Súmula 390 do TST)",
       tags: "empregado publico clt conselhos cofen coren concurso obrigatorio dispensa motivada tema 1022 re 688267 sumula 390 tst estabilidade art 41 teto acumulacao justica do trabalho lei 5905 art 19",
-      leis: ["cf88", "clt", "l5905", "l8429"],
+      leis: ["cf88", "clt", "l5905", "l8429", "l8036"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Empregado público é o agente que ocupa <b>emprego público</b>, vínculo contratual regido pela CLT, em pessoa jurídica da Administração direta ou indireta. É a situação de todo o pessoal do Cofen e dos Corens (Lei 5.905, art. 19). O regime é <b>híbrido</b>: contratual-trabalhista na base (CLT, FGTS, RGPS, Justiça do Trabalho), mas com as derrogações do art. 37 da CF que alcançam cargos, <b>empregos</b> e funções: concurso público, teto, vedação de acumulação, improbidade, nepotismo, controle do TCU e, segundo o TST, estabilidade do art. 41 para os celetistas de autarquia (Súmula 390, I). A questão central da prova é a <b>dispensa</b>: não pode ser imotivada.</p>
@@ -292,7 +292,7 @@ ROTA.add({
       tit: "Sindicância e processo administrativo disciplinar",
       sub: "Modelo da Lei 8.112/1990, aplicação subsidiária da Lei 9.784 e adaptações ao quadro celetista dos conselhos",
       tags: "sindicancia processo administrativo disciplinar pad fases instauracao inquerito julgamento comissao prazos 30 60 dias afastamento preventivo prescricao 5 anos sumulas stj 592 611 635 641 650 651 sumula vinculante 5 defesa tecnica",
-      leis: ["l8112", "l9784", "cf88", "clt"],
+      leis: ["l8112", "l9784", "cf88", "clt", "rc706"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Sindicância e processo administrativo disciplinar (PAD) são os instrumentos de apuração de infrações funcionais. O modelo normativo é a <b>Lei 8.112/1990</b> (arts. 143 a 182), que a banca cobra mesmo para entidades celetistas, porque seus princípios e fases são replicados nos regimentos e resoluções dos conselhos e porque a Lei 9.784/1999 se aplica subsidiariamente (art. 69). Nos Corens, a apuração de falta de empregado público segue norma interna que deve garantir <b>contraditório e ampla defesa</b> (CF, art. 5º, LV), pressuposto para a dispensa motivada e, para o empregado estável, condição de validade da perda do emprego (CF, art. 41, § 1º, II; Súmula 390, I, do TST).</p>

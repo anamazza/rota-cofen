@@ -20,7 +20,7 @@ ROTA.add({
       tit: "Natureza jurídica das autarquias corporativas",
       sub: "Cofen e Corens: autarquias federais especiais que exercem função típica de Estado",
       tags: "autarquia corporativa natureza juridica adi 1717 ms 21797 adc 36 adi 3026 oab cofen coren lei 5905 personalidade direito publico",
-      leis: ["l5905", "cf88"],
+      leis: ["l5905", "cf88", "dl200"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Os conselhos de fiscalização profissional (Cofen, Corens, CFM, CRMs, Crea, CFC etc.) são <b>autarquias federais</b> de natureza especial, chamadas pela doutrina de <b>autarquias corporativas</b> ou profissionais. Criados por lei, têm personalidade jurídica de <b>direito público</b>, exercem <b>poder de polícia</b> sobre o exercício profissional e cobram <b>contribuições de interesse das categorias profissionais</b> (CF, art. 149). O STF fixou o quadro básico em três julgados: <b>ADI 1.717</b> (fiscalização profissional é atividade típica de Estado, indelegável a ente privado), <b>MS 21.797</b> (são autarquias e prestam contas ao TCU) e <b>ADC 36</b> (é constitucional o regime celetista de seus empregados, exigido concurso público).</p>
@@ -105,7 +105,7 @@ ROTA.add({
       tit: "Competência normativa, fiscalizatória, disciplinar e tributária",
       sub: "O que o Cofen e os Corens podem fazer e com que limite",
       tags: "competencia normativa resolucao cofen fiscalizatoria disciplinar tributaria anuidade legalidade lei 5905 art 8 art 15 lei 7498 reserva legal",
-      leis: ["l5905", "l7498", "l12514", "cf88"],
+      leis: ["l5905", "l7498", "l12514", "cf88", "l6839", "rc564"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>As competências dos conselhos decorrem de <b>lei</b> e são divididas em quatro feixes: <b>normativa</b> (regulamentar o exercício dentro dos limites legais), <b>fiscalizatória</b> (verificar habilitação e condições do exercício), <b>disciplinar</b> (julgar infrações éticas e aplicar penas) e <b>tributária</b> (arrecadar anuidades, taxas e multas). Nenhuma delas é originária: o conselho não cria profissão, não restringe o exercício além da lei (CF, art. 5º, XIII) e não institui tributo sem lei (CF, art. 150, I; Tema 540/STF).</p>
@@ -139,7 +139,7 @@ ROTA.add({
       tit: "Poder de polícia administrativa dos conselhos",
       sub: "Fiscalização do exercício profissional, autos de infração, multas e interdição ética",
       tags: "poder de policia fiscalizacao auto de infracao multa interdicao etica exercicio ilegal enfermagem responsavel tecnico ctn art 78 indelegabilidade",
-      leis: ["l7498", "l5905", "d94406", "l12514"],
+      leis: ["l7498", "l5905", "d94406", "l12514", "l6839"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>O poder de polícia dos conselhos é o fundamento de toda a atividade fiscalizatória: limita a liberdade de exercício profissional (CF, art. 5º, XIII, norma de eficácia contida) em favor da segurança da coletividade, especialmente dos pacientes. Tem os atributos clássicos (<b>discricionariedade</b> relativa, <b>autoexecutoriedade</b> limitada e <b>coercibilidade</b>) e é <b>indelegável</b> a particulares (ADI 1.717). Manifesta-se em ciclo: ordem (lei e resoluções), consentimento (inscrição e carteira), fiscalização (visitas, autos) e sanção (multa, interdição, penas éticas).</p>
@@ -182,7 +182,7 @@ ROTA.add({
       tit: "Prerrogativas institucionais dos conselhos",
       sub: "Imunidade recíproca, prazos em dobro, remessa necessária, custas e a exclusão do precatório",
       tags: "prerrogativas imunidade tributaria reciproca prazo em dobro cpc 183 remessa necessaria 496 custas lei 9289 precatorio tema 877 re 938837 honorarios",
-      leis: ["cf88", "cpc", "l12016"],
+      leis: ["cf88", "cpc", "l12016", "l9289"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Como autarquias, Cofen e Corens gozam das prerrogativas constitucionais e processuais da Fazenda Pública: <b>imunidade tributária recíproca</b> (CF, art. 150, VI, a, e § 2º), <b>prazo em dobro</b> e intimação pessoal (CPC, art. 183), <b>remessa necessária</b> (CPC, art. 496), honorários escalonados (CPC, art. 85, § 3º) e cobrança pela <b>LEF</b>. Mas há duas exceções que a banca explora: os conselhos <b>não são isentos de custas</b> na Justiça Federal (Lei 9.289/1996, art. 4º, p. único) e <b>não se submetem ao regime de precatórios</b> (RE 938.837, Tema 877).</p>
@@ -223,10 +223,10 @@ ROTA.add({
       tit: "Processo ético-disciplinar no Sistema Cofen/Corens",
       sub: "Garantias constitucionais, Código de Ética (Res. Cofen 564/2017) e penalidades do art. 18 da Lei 5.905",
       tags: "processo etico disciplinar codigo de etica resolucao 564 2017 codigo de processo etico penalidades advertencia multa censura suspensao cassacao ampla defesa contraditorio prescricao",
-      leis: ["l5905", "l7498", "cf88", "l9784"],
+      leis: ["l5905", "l7498", "cf88", "l9784", "rc564", "rc706"],
       body: `
 <h4>Em 1 minuto</h4>
-<p>O processo ético-disciplinar (PED) é o instrumento pelo qual o Coren apura infração ao <b>Código de Ética dos Profissionais de Enfermagem</b> (Resolução Cofen 564/2017) e aplica as penas do <b>art. 18 da Lei 5.905/1973</b>. Segue o <b>Código de Processo Ético-Disciplinar</b> aprovado por resolução do Cofen (Resolução Cofen 370/2010, com alterações posteriores; conferir a resolução vigente), com aplicação <b>subsidiária</b> da Lei 9.784/1999 e observância obrigatória do <b>contraditório e da ampla defesa</b> (CF, art. 5º, LV). O julgamento é do <b>Plenário</b> do Coren; a cassação é do <b>Cofen</b>, ouvido o Regional; os recursos vão ao Cofen.</p>
+<p>O processo ético-disciplinar (PED) é o instrumento pelo qual o Coren apura infração ao <b>Código de Ética dos Profissionais de Enfermagem</b> (Resolução Cofen 564/2017) e aplica as penas do <b>art. 18 da Lei 5.905/1973</b>. Segue o <b>Código de Processo Ético-Disciplinar</b> aprovado pela <b>Resolução Cofen 706/2022</b> (alterada pela Res. 758/2024), que revogou a Resolução Cofen 370/2010, com aplicação <b>subsidiária</b> da Lei 9.784/1999 e observância obrigatória do <b>contraditório e da ampla defesa</b> (CF, art. 5º, LV). O julgamento é do <b>Plenário</b> do Coren; a cassação é do <b>Cofen</b>, ouvido o Regional; os recursos vão ao Cofen.</p>
 
 <h4>As penas e a alçada</h4>
 <div class="lei"><span class="ref">Lei 5.905/1973, art. 18</span>Aos infratores do Código de Deontologia de Enfermagem poderão ser aplicadas as seguintes penas: I - advertência verbal; II - multa; III - censura; IV - suspensão do exercício profissional; V - cassação do direito ao exercício profissional. § 1º As penas referidas nos incisos I, II, III e IV deste artigo são da alçada dos Conselhos Regionais e a referida no inciso V, do Conselho Federal, ouvido o Conselho Regional interessado. § 2º O valor das multas, bem como as infrações que implicam nas diferentes penalidades, serão disciplinados no Regimento do Conselho Federal e dos Conselhos Regionais.</div>
@@ -262,7 +262,7 @@ ROTA.add({
       tit: "Processo administrativo nos conselhos: Lei 9.784/1999 subsidiária",
       sub: "Princípios, direitos do administrado, motivação, decadência e recursos aplicados ao Cofen e aos Corens",
       tags: "processo administrativo lei 9784 subsidiaria art 69 motivacao art 50 decadencia art 54 recurso art 59 dez dias tres instancias efeito suspensivo inscricao cancelamento",
-      leis: ["l9784", "l5905", "cf88"],
+      leis: ["l9784", "l5905", "cf88", "rc706"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>A Lei 9.784/1999 rege o processo administrativo na <b>Administração Federal direta e indireta</b> (art. 1º), o que inclui o Cofen e os Corens, autarquias federais. Para os processos com lei própria (ético-disciplinar, execução de multas), ela se aplica <b>subsidiariamente</b> (art. 69). Para os demais (inscrição, cancelamento, registro de empresa, licitações, pessoal, pedidos de certidão, LAI), aplica-se <b>diretamente</b>. Os pontos mais cobrados: princípios do art. 2º, direitos do art. 3º, motivação obrigatória (art. 50), decadência de cinco anos para anular atos favoráveis (art. 54), recurso em dez dias (art. 59), três instâncias (art. 57) e ausência de efeito suspensivo automático (art. 61).</p>
@@ -305,7 +305,7 @@ ROTA.add({
       tit: "Responsabilidade dos agentes públicos e dos profissionais inscritos",
       sub: "Conselheiros, empregados, fiscais e profissionais de enfermagem: esferas civil, administrativa, penal e por improbidade",
       tags: "responsabilidade agentes publicos conselheiros empregados improbidade lei 8429 dolo responsabilidade civil estado art 37 par 6 tema 940 regresso profissional inscrito responsabilidade etica civil penal",
-      leis: ["cf88", "l8429", "l5905", "cc"],
+      leis: ["cf88", "l8429", "l5905", "cc", "rc564"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>No Sistema Cofen/Corens há dois grupos de responsáveis: os <b>agentes públicos</b> (conselheiros eleitos, diretores, empregados celetistas, enfermeiros fiscais, procuradores, membros de comissões de licitação) e os <b>profissionais inscritos</b> (enfermeiros, técnicos, auxiliares, parteiras). Os primeiros respondem como agentes de autarquia federal: civilmente em regresso (CF, art. 37, § 6º), por <b>improbidade</b> (Lei 8.429/1992, com a Lei 14.230/2021), perante o <b>TCU</b> (Lei 8.443/1992) e criminalmente (Código Penal, art. 327). Os segundos respondem nas esferas ética (Lei 5.905, art. 18), civil (CC, arts. 186, 927 e 951), penal e trabalhista, de forma <b>independente</b>.</p>
@@ -387,7 +387,7 @@ ROTA.add({
       tit: "Judicialização da atividade fiscalizatória",
       sub: "Justiça Federal, Súmula 66/STJ, legitimidade, mandado de segurança e ações típicas envolvendo o Coren",
       tags: "judicializacao justica federal art 109 sumula 66 stj execucao fiscal legitimidade mandado de seguranca autoridade coatora acao civil publica justica do trabalho competencia conselhos",
-      leis: ["cf88", "l12016", "cpc", "l5905"],
+      leis: ["cf88", "l12016", "cpc", "l5905", "l7347", "l10259"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Toda a atividade do Coren pode ser levada ao Judiciário, e o foro é a <b>Justiça Federal</b> (CF, art. 109, I: causas em que autarquia federal for interessada como autora, ré, assistente ou oponente), inclusive as <b>execuções fiscais</b> de anuidades (Súmula 66/STJ). Exceções: causas de <b>falência, acidente do trabalho</b> e as sujeitas à Justiça <b>Eleitoral e do Trabalho</b> (art. 109, I, parte final). As relações de emprego dos celetistas do conselho vão à <b>Justiça do Trabalho</b>. Os instrumentos mais comuns são o mandado de segurança contra ato do presidente do Coren, a ação anulatória de pena ética ou de auto de infração, a ação declaratória de inexigibilidade de anuidade, os embargos à execução fiscal e a ação civil pública.</p>
@@ -425,7 +425,7 @@ ROTA.add({
       tit: "Jurisprudência dos tribunais superiores aplicada aos conselhos",
       sub: "Temas de repercussão geral, repetitivos e súmulas que a prova cobra: anuidades, inscrição, registro de empresas, piso da enfermagem",
       tags: "jurisprudencia stf stj tema 540 tema 829 tema 732 tema 877 tema 696 adi 1717 adc 36 adi 3026 adi 4697 adi 7222 piso enfermagem lei 14434 sumula 66 registro pessoa juridica lei 6839",
-      leis: ["cf88", "l7498", "l12514"],
+      leis: ["cf88", "l7498", "l12514", "l6839", "l9289"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>A prova de Advogado do Cofen exige conhecer as teses que moldam o dia a dia jurídico dos conselhos. Agrupe-as em cinco blocos: (1) <b>natureza e regime</b>: ADI 1.717, MS 21.797, ADC 36, ADI 3.026; (2) <b>anuidades e legalidade tributária</b>: Tema 540, Tema 829, ADI 4.697, Tema 732, Tema 696/STJ; (3) <b>prerrogativas</b>: Tema 877 (precatório), Súmula 66/STJ; (4) <b>inscrição, registro e exercício</b>: Lei 6.839/1980 na leitura do STJ, Tema 505 (exame de proficiência); (5) <b>piso da enfermagem</b>: Lei 14.434/2022, EC 127/2022 e ADI 7.222.</p>

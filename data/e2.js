@@ -16,7 +16,7 @@ ROTA.add({
       tit: "Regime jurídico-administrativo e princípios",
       sub: "Prerrogativas e sujeições; princípios do art. 37 da CF e os implícitos cobrados pela Quadrix",
       tags: "regime juridico administrativo principios legalidade impessoalidade moralidade publicidade eficiencia supremacia indisponibilidade razoabilidade proporcionalidade autotutela seguranca juridica",
-      leis: ["cf88", "l9784", "lindb"],
+      leis: ["cf88", "l9784", "lindb", "l4717"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>O regime jurídico-administrativo é o conjunto de normas de direito público que dá à Administração <b>prerrogativas</b> que o particular não tem (autoexecutoriedade, presunção de legitimidade, cláusulas exorbitantes) e, ao mesmo tempo, impõe <b>sujeições</b> que o particular não sofre (licitação, concurso, motivação, publicidade). Esse binômio é explicado por dois superprincípios: <b>supremacia do interesse público</b> (fundamenta as prerrogativas) e <b>indisponibilidade do interesse público</b> (fundamenta as sujeições). O Cofen e os Corens, por serem autarquias federais, estão integralmente submetidos a esse regime, ainda que seus empregados sejam celetistas.</p>
@@ -58,7 +58,7 @@ ROTA.add({
       tit: "Organização administrativa",
       sub: "Centralização e descentralização, concentração e desconcentração, Administração direta e indireta",
       tags: "organizacao administrativa descentralizacao desconcentracao autarquia fundacao empresa publica sociedade de economia mista orgao entidade cofen autarquia corporativa",
-      leis: ["cf88", "l5905", "l9784"],
+      leis: ["cf88", "l5905", "l9784", "l13303"],
       body: `
 <h4>Em 1 minuto</h4>
 <p><b>Centralização</b>: a atividade é prestada pela própria pessoa política (União) por meio de seus órgãos. <b>Descentralização</b>: a atividade é transferida a outra pessoa jurídica, por lei (outorga, para a Administração indireta) ou por contrato/ato (delegação, para concessionários e permissionários). <b>Desconcentração</b>: distribuição interna de competências entre órgãos da mesma pessoa jurídica, criando hierarquia. <b>Concentração</b>: o inverso, extinção de órgãos. O Cofen é fruto de descentralização por outorga legal (Lei 5.905/1973); dentro dele, os departamentos e câmaras técnicas são fruto de desconcentração.</p>
@@ -102,7 +102,7 @@ ROTA.add({
       tit: "Atos administrativos",
       sub: "Conceito, requisitos, atributos, classificação, extinção, anulação, revogação e convalidação",
       tags: "ato administrativo requisitos competencia finalidade forma motivo objeto atributos presuncao legitimidade imperatividade autoexecutoriedade tipicidade revogacao anulacao convalidacao sumula 473 teoria motivos determinantes",
-      leis: ["l9784", "cf88"],
+      leis: ["l9784", "cf88", "l4717"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Ato administrativo é a declaração unilateral do Estado (ou de quem lhe faça as vezes), no exercício de prerrogativas públicas, sob regime de direito público e sujeita a controle judicial, que produz efeitos jurídicos imediatos. Distingue-se do fato administrativo (evento material, como a demolição) e do ato de direito privado da Administração (locação de imóvel pelo Coren).</p>
@@ -205,7 +205,7 @@ ROTA.add({
       tit: "Licitações e contratos - Lei 14.133/2021",
       sub: "Princípios, fases, modalidades, critérios de julgamento, contratação direta, contratos, cláusulas exorbitantes, alteração, extinção, sanções",
       tags: "lei 14133 licitacao pregao concorrencia concurso leilao dialogo competitivo dispensa inexigibilidade clausulas exorbitantes 25 por cento 50 por cento reforma alteracao contrato extincao sancoes fiscal de contrato pncp",
-      leis: ["l14133", "cf88"],
+      leis: ["l14133", "cf88", "l13303"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>A Lei 14.133/2021 é a lei geral de licitações e contratos para as Administrações diretas, <b>autárquicas</b> e fundacionais de todos os entes (art. 1º). O Cofen e os Corens, autarquias federais, submetem-se a ela integralmente; a Lei 8.666/1993 foi revogada ao final da transição (30/12/2023). Empresas estatais seguem a Lei 13.303/2016, salvo os crimes (art. 178).</p>
@@ -258,7 +258,7 @@ ROTA.add({
       tit: "Agentes públicos",
       sub: "Espécies; cargo, emprego e função; acesso, acumulação, estabilidade; direitos, deveres e responsabilidades",
       tags: "agentes publicos agentes politicos servidores empregados publicos cargo emprego funcao concurso estabilidade acumulacao teto remuneratorio responsabilidade civil penal administrativa independencia das instancias",
-      leis: ["cf88", "clt", "l5905"],
+      leis: ["cf88", "clt", "l5905", "l605"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Agente público é toda pessoa física que exerce função pública, ainda que transitoriamente e sem remuneração. A classificação de Celso Antônio Bandeira de Mello: <b>agentes políticos</b> (chefes do Executivo, ministros, parlamentares, magistrados e membros do MP para parte da doutrina); <b>servidores estatais</b>, divididos em servidores públicos estatutários (cargo), empregados públicos celetistas (emprego) e temporários (função, CF, art. 37, IX); <b>particulares em colaboração</b> (mesários, jurados, concessionários, conselheiros do Cofen no exercício de mandato honorífico). Os conselheiros dos Corens, eleitos e não remunerados (Lei 5.905, art. 14), são agentes públicos honoríficos; os empregados concursados do Coren são empregados públicos.</p>

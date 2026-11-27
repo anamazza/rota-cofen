@@ -11,8 +11,9 @@ Estrutura herdada do app Rota Transpetro: abas Hoje, Ler (resumos e leis na ínt
 | `index.html`, `styles.css`, `app.js` | o aplicativo |
 | `manifest.json`, `sw.js`, `icons/` | instalação como app (PWA) e uso offline |
 | `data/b1.js` … `data/e8.js` | conteúdo por bloco do edital (temas, resumos, mapas, cartões, questões, simulado, discursiva) |
-| `data/leis/*.json`, `data/leis-index.js` | leis na íntegra, baixadas do Planalto |
-| `tools/fetch_leis.py` | baixa/atualiza as leis |
+| `data/leis/*.json`, `data/leis-index.js` | 65 normas na íntegra: leis e decretos do Planalto e resoluções do Cofen |
+| `tools/fetch_leis.py` | baixa/atualiza as leis do Planalto (texto compilado, sem os trechos revogados) |
+| `tools/fetch_cofen.py` | baixa/atualiza as resoluções do site do Cofen (página + anexos em PDF) |
 | `tools/build_sw.py` | regenera o `sw.js` (rodar após qualquer alteração de conteúdo) |
 | `tools/validate.js` | confere a estrutura e as contagens dos arquivos de conteúdo |
 | `CONTENT_SPEC.md` | formato dos arquivos de conteúdo |
@@ -27,6 +28,8 @@ python -m http.server 8765 --bind 127.0.0.1 --directory rota-cofen
 Depois abra http://localhost:8765 no navegador. O service worker só funciona em `http://localhost` ou `https://`.
 
 ## Atualizar conteúdo
+
+Para atualizar as leis: `python -P tools/fetch_leis.py` (todas) ou com os slugs desejados; resoluções do Cofen: `python -P tools/fetch_cofen.py`. Depois regenere `data/leis-index.js` a partir de `data/leis/index.json` (`var LEIS_INDEX=<json>;`) e siga os passos abaixo.
 
 1. Edite o arquivo do bloco em `data/` seguindo o `CONTENT_SPEC.md`.
 2. `node tools/validate.js` (zero erros).

@@ -19,7 +19,7 @@ ROTA.add({
       tit: "Princípios e fontes do Direito do Trabalho",
       sub: "Proteção, norma mais favorável, negociado sobre o legislado e o art. 8º da CLT",
       tags: "princípios fontes proteção norma mais favorável in dubio pro operario primazia da realidade irrenunciabilidade negociado legislado 611-A 611-B tema 1046",
-      leis: ["clt", "l13467", "cf88"],
+      leis: ["clt", "l13467", "cf88", "l8036", "l605", "l12506"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>O Direito do Trabalho nasce da desigualdade material entre quem contrata e quem vende a força de trabalho. Por isso seu princípio matriz é o da <b>proteção</b>, do qual derivam a regra da <b>norma mais favorável</b>, a da <b>condição mais benéfica</b> e o <b>in dubio pro operario</b>. A reforma trabalhista (Lei 13.467/2017) não revogou esses princípios, mas limitou sua força em pontos específicos: criou a prevalência do negociado sobre o legislado (art. 611-A), listou os direitos indisponíveis (art. 611-B) e proibiu a jurisprudência de criar obrigações não previstas em lei (art. 8º, § 2º). Para a prova Quadrix, o essencial é saber o texto do art. 8º, a lista do art. 611-A/611-B e a tese do STF no Tema 1046.</p>
@@ -65,7 +65,7 @@ ROTA.add({
       tit: "Relação de trabalho x relação de emprego",
       sub: "Requisitos do art. 3º da CLT, autônomo, eventual, estagiário, trabalho temporário e terceirização",
       tags: "relação de emprego requisitos pessoalidade subordinação não eventualidade onerosidade autônomo 442-B eventual estagiário lei 11788 terceirização lei 6019 tema 725 súmula 331 tema 246 pejotização",
-      leis: ["clt", "l13467", "cf88"],
+      leis: ["clt", "l13467", "cf88", "l8036", "l11788"],
       body: `
 <h4>Em 1 minuto</h4>
 <p><b>Relação de trabalho</b> é gênero: toda prestação de atividade humana por pessoa física a outrem (autônomo, eventual, estagiário, avulso, voluntário, empregado). <b>Relação de emprego</b> é espécie, definida pelos arts. 2º e 3º da CLT, com cinco requisitos cumulativos: pessoa física, pessoalidade, não eventualidade, onerosidade e subordinação. A competência da Justiça do Trabalho (CF art. 114, I) alcança o gênero, mas os direitos da CLT só nascem na espécie. A terceirização é lícita em qualquer atividade (STF, Tema 725), com responsabilidade subsidiária do tomador; na Administração Pública, inclusive autarquias como o Cofen e os Corens, a terceirização irregular não gera vínculo (Súmula 331, II, do TST) e a responsabilidade subsidiária depende de culpa comprovada (Tema 246; Lei 14.133/2021, art. 121, § 2º).</p>
@@ -112,7 +112,7 @@ ROTA.add({
       tit: "Contrato de trabalho: formação, alteração, suspensão e interrupção",
       sub: "Arts. 442 a 476-A da CLT; conselhos como empregadores celetistas",
       tags: "contrato de trabalho prazo determinado experiência intermitente alteração 468 transferência 469 jus variandi suspensão interrupção 473 476 auxílio-doença aposentadoria por invalidez concurso público conselhos adc 36",
-      leis: ["clt", "l13467", "cf88", "l5905"],
+      leis: ["clt", "l13467", "cf88", "l5905", "l8036", "l605"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>O contrato individual de trabalho é o "acordo tácito ou expresso, correspondente à relação de emprego" (art. 442). Pode ser verbal ou escrito, por prazo determinado ou indeterminado, ou intermitente (art. 443). Uma vez formado, suas condições só podem ser alteradas por mútuo consentimento <b>e</b> sem prejuízo ao empregado (art. 468). Durante a vigência, há períodos em que não há trabalho: se o empregador continua pagando salário e contando tempo de serviço, é <b>interrupção</b>; se cessam as obrigações principais de ambos, é <b>suspensão</b>. Nos conselhos de fiscalização, o contrato só nasce validamente após concurso público (CF art. 37, II), sob pena de nulidade com os efeitos restritos da Súmula 363 do TST.</p>
@@ -155,7 +155,7 @@ ROTA.add({
       tit: "Extinção do contrato de trabalho",
       sub: "Modalidades, verbas rescisórias, aviso prévio, justa causa (art. 482), rescisão indireta (art. 483), acordo (art. 484-A) e dispensa motivada nos conselhos",
       tags: "rescisão extinção dispensa sem justa causa justa causa 482 rescisão indireta 483 acordo 484-A culpa recíproca aviso prévio 487 lei 12506 verbas rescisórias 477 multa 40% fgts seguro-desemprego dispensa motivada tema 1022 re 688267 súmula 390 dispensa coletiva tema 638",
-      leis: ["clt", "l13467", "cf88"],
+      leis: ["clt", "l13467", "cf88", "l8036", "l12506"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>O contrato pode terminar por iniciativa do empregador (dispensa sem justa causa ou com justa causa, art. 482), do empregado (demissão ou rescisão indireta, art. 483), de ambos (acordo do art. 484-A, culpa recíproca do art. 484), por término do prazo, por morte do empregado ou do empregador pessoa física, por força maior ou factum principis (arts. 501 a 504 e 486). Cada modalidade tem um pacote de verbas distinto; a prova explora exatamente essas diferenças, os prazos (10 dias para pagar, art. 477, § 6º) e o aviso prévio proporcional (Lei 12.506/2011). Para o Cofen e os Corens há uma camada a mais: a dispensa do empregado concursado deve ser <b>motivada</b>.</p>
@@ -201,7 +201,7 @@ ROTA.add({
       tit: "Duração do trabalho e períodos de descanso",
       sub: "Jornada, horas extras, compensação e banco de horas, intervalos, trabalho noturno, teletrabalho e EC 141/2026",
       tags: "jornada duração do trabalho horas extras adicional 50% banco de horas 59 compensação 12x36 59-A intervalo intrajornada 71 interjornada 66 repouso semanal 67 noturno 73 teletrabalho 75-B 62 controle de jornada 74 tempo à disposição 4 ec 141 40 horas",
-      leis: ["clt", "l13467", "cf88"],
+      leis: ["clt", "l13467", "cf88", "l8036", "l605"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>A Constituição fixa o teto da jornada normal: 8 horas diárias e, após a <b>EC 141/2026</b>, <b>40 horas semanais</b> (art. 7º, XIII; o texto anterior dizia 44), facultada a compensação e a redução por acordo ou convenção coletiva. A CLT (art. 58) fala apenas em 8 horas diárias e permite até 2 horas extras diárias com adicional mínimo de 50% (art. 59, § 1º; CF art. 7º, XVI). Compensação pode ocorrer por acordo individual no mesmo mês (§ 6º), por banco de horas semestral em acordo individual escrito (§ 5º) ou anual por norma coletiva (§ 2º). Intervalos: 11 horas entre jornadas (art. 66), 24 horas semanais preferencialmente aos domingos (art. 67), 1 a 2 horas intrajornada para jornadas acima de 6 horas e 15 minutos para as de 4 a 6 horas (art. 71). A supressão do intrajornada paga só o período suprimido, com 50%, em caráter indenizatório (art. 71, § 4º).</p>
@@ -252,7 +252,7 @@ ROTA.add({
       tit: "Salário e remuneração",
       sub: "Conceito, parcelas salariais e indenizatórias (art. 457), salário-utilidade (art. 458), equiparação (art. 461), irredutibilidade e proteção",
       tags: "salário remuneração 457 gorjeta gratificações comissões prêmios abonos diárias ajuda de custo auxílio-alimentação 458 utilidades equiparação salarial 461 quadro de carreira irredutibilidade 7 VI descontos 462 pagamento 459 teto remuneratório",
-      leis: ["clt", "l13467", "cf88"],
+      leis: ["clt", "l13467", "cf88", "l605"],
       body: `
 <h4>Em 1 minuto</h4>
 <p><b>Salário</b> é a contraprestação paga diretamente pelo empregador; <b>remuneração</b> é o salário mais as gorjetas pagas por terceiros (art. 457, caput). Integram o salário a importância fixa, as gratificações legais e as comissões (§ 1º). Não integram, ainda que habituais, ajuda de custo, auxílio-alimentação (vedado em dinheiro), diárias de viagem, prêmios e abonos (§ 2º). Equiparação salarial exige identidade de função, mesmo empregador, mesmo estabelecimento, diferença de tempo de serviço de até 4 anos e de função de até 2 anos, e é afastada por quadro de carreira ou plano de cargos e salários sem necessidade de homologação (art. 461). O salário é irredutível, salvo norma coletiva (CF art. 7º, VI).</p>
@@ -305,7 +305,7 @@ ROTA.add({
       tit: "Férias, 13º salário e FGTS",
       sub: "Arts. 129 a 153 da CLT; Leis 4.090/1962 e 4.749/1965; Lei 8.036/1990 e Tema 608 do STF",
       tags: "férias período aquisitivo concessivo 130 faltas 134 fracionamento 137 dobro 143 abono pecuniário 145 pagamento férias coletivas 139 décimo terceiro 13º lei 4090 4749 fgts lei 8036 8% multa 40% saque prescrição quinquenal tema 608 súmula 362",
-      leis: ["clt", "l13467", "cf88"],
+      leis: ["clt", "l13467", "cf88", "l8036", "l4090", "l4749", "l605", "l11788"],
       body: `
 <h4>Em 1 minuto</h4>
 <p><b>Férias</b>: após 12 meses de contrato (período aquisitivo), o empregado tem direito a 30 dias corridos se faltou injustificadamente até 5 vezes, 24 dias com 6 a 14 faltas, 18 dias com 15 a 23 e 12 dias com 24 a 32 faltas (art. 130). O empregador concede nos 12 meses seguintes (período concessivo), na época que melhor lhe convier, em até 3 períodos com concordância do empregado (14 + 5 + 5 no mínimo), avisando com 30 dias e pagando 2 dias antes, com 1/3 constitucional. Fora do prazo, paga em dobro (art. 137). <b>13º</b>: 1/12 da remuneração de dezembro por mês trabalhado (fração igual ou superior a 15 dias conta como mês), adiantamento entre fevereiro e novembro e saldo até 20 de dezembro. <b>FGTS</b>: depósito de 8% da remuneração até o dia 20 do mês seguinte, multa de 40% na dispensa imotivada (20% na culpa recíproca e no acordo), prescrição quinquenal após o Tema 608 do STF.</p>
@@ -349,7 +349,7 @@ ROTA.add({
       tit: "Organização e competência da Justiça do Trabalho",
       sub: "CF arts. 111 a 116; competência material do art. 114 e limites (ADI 3395, Súmulas Vinculantes 22, 23 e 53)",
       tags: "justiça do trabalho organização tst trt varas 111 111-A 112 113 114 115 116 competência material relação de trabalho greve sindical mandado de segurança habeas corpus conflitos de competência contribuições previdenciárias adi 3395 estatutário súmula vinculante 22 23 53 competência territorial 651 anuidades justiça federal",
-      leis: ["cf88", "clt"],
+      leis: ["cf88", "clt", "l9507"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>A Justiça do Trabalho é formada pelo TST, pelos TRTs e pelos Juízes do Trabalho (CF art. 111). O TST tem 27 ministros, com mais de 35 e menos de 70 anos, um quinto oriundo da advocacia e do MPT (art. 111-A); junto a ele funcionam a ENAMAT e o CSJT. Os TRTs têm no mínimo 7 juízes (art. 115) e as Varas são presididas por juiz singular (art. 116). A competência material está no art. 114: ações oriundas da relação de trabalho (inclusive contra a administração direta e indireta), greve, representação sindical, mandados de segurança e habeas corpus em matéria trabalhista, conflitos de competência, danos morais e patrimoniais da relação de trabalho, penalidades administrativas impostas pelos órgãos de fiscalização do trabalho, execução de ofício das contribuições previdenciárias e outras controvérsias previstas em lei. Ficam fora: servidores estatutários (ADI 3395), cobrança de anuidades dos conselhos (Justiça Federal) e complementação de aposentadoria de previdência privada (Justiça comum, Tema 190 do STF).</p>
@@ -387,7 +387,7 @@ ROTA.add({
       tit: "Procedimentos nos dissídios individuais",
       sub: "Rito ordinário, sumaríssimo e de alçada; petição, audiência, revelia, provas, honorários sucumbenciais (art. 791-A) e justiça gratuita (art. 790)",
       tags: "dissídio individual rito ordinário sumaríssimo 852-A alçada lei 5584 petição inicial 840 pedido líquido notificação 841 audiência 843 preposto revelia 844 contestação 847 provas 818 ônus testemunhas 821 honorários sucumbenciais 791-A justiça gratuita 790 adi 5766 custas 789 790-A prazos 775 775-A jus postulandi 791 prerrogativas fazenda pública decreto-lei 779 prazo em dobro quádruplo",
-      leis: ["clt", "l13467", "cpc"],
+      leis: ["clt", "l13467", "cpc", "l5584", "dl779"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>O processo do trabalho tem três ritos para dissídios individuais: <b>sumário ou de alçada</b> (Lei 5.584/1970, art. 2º, §§ 3º e 4º: causas até 2 salários mínimos, sem recurso salvo matéria constitucional), <b>sumaríssimo</b> (CLT arts. 852-A a 852-I: até 40 salários mínimos, excluída a Administração Pública direta, autárquica e fundacional) e <b>ordinário</b> (arts. 837 a 852). A petição deve trazer pedido certo, determinado e com valor (art. 840, § 1º); a audiência começa pela proposta de conciliação (art. 846), segue com defesa (art. 847), instrução e razões finais de 10 minutos (art. 850). Ausência do reclamante arquiva; do reclamado, gera revelia e confissão, mas se o advogado comparecer com contestação ela é aceita (art. 844, § 5º). Honorários de sucumbência entre 5% e 15% (art. 791-A), devidos até contra a Fazenda Pública; justiça gratuita a quem recebe até 40% do teto do RGPS ou comprovar insuficiência (art. 790, §§ 3º e 4º). O Cofen e os Corens, como autarquias, têm as prerrogativas do Decreto-Lei 779/1969 e são isentos de custas (art. 790-A, I).</p>
@@ -434,7 +434,7 @@ ROTA.add({
       tit: "Recursos no processo do trabalho",
       sub: "Pressupostos, RO, RR e transcendência, agravos, embargos, ED, depósito recursal (art. 899) e prerrogativas das autarquias",
       tags: "recursos trabalhistas 893 recurso ordinário 895 recurso de revista 896 transcendência 896-A agravo de instrumento agravo de petição 897 embargos de declaração 897-A embargos tst 894 depósito recursal 899 isenção redução metade entidades sem fins lucrativos justiça gratuita filantrópicas recuperação judicial fiança seguro garantia decreto-lei 779 dispensa depósito prazo em dobro remessa necessária súmula 303 súmula 214 interlocutórias irrecorribilidade efeito devolutivo recurso adesivo súmula 283 prequestionamento",
-      leis: ["clt", "l13467", "cpc"],
+      leis: ["clt", "l13467", "cpc", "l5584", "dl779"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>O sistema recursal trabalhista é marcado por quatro traços: <b>irrecorribilidade imediata das interlocutórias</b> (art. 893, § 1º), <b>efeito meramente devolutivo</b> com execução provisória até a penhora (art. 899), <b>prazo uniforme de 8 dias</b> (Lei 5.584/1970, art. 6º; CLT arts. 895 a 897) e <b>depósito recursal</b> como pressuposto para o empregador recorrer de condenação em pecúnia. Os recursos do art. 893 são embargos, recurso ordinário, recurso de revista e agravo (de instrumento e de petição), aos quais se somam os embargos de declaração (art. 897-A), o agravo interno e o recurso adesivo (Súmula 283). O recurso de revista depende de transcendência (art. 896-A). As autarquias, incluídos o Cofen e os Corens, têm prazo em dobro, dispensa de depósito e remessa necessária (DL 779/1969).</p>

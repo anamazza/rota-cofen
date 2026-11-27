@@ -9,14 +9,11 @@ O conteúdo dos 14 blocos foi escrito a partir do edital e conferido contra os t
 - TST: Súmula 390, I (estabilidade do celetista concursado de autarquia) aplicada aos conselhos, tema não pacificado; Súmula 32 (abandono de emprego, 30 dias); Súmula 450 e ADPF 501; Tema Repetitivo 21 (justiça gratuita), número incerto; extensão do DL 779/1969 (prazos em dobro, dispensa de depósito recursal) aos conselhos.
 - TCU: Resolução 344/2022 (prescrição) e prazo de 15 dias para resposta a audiência, citado como "em regra".
 
-## Normas citadas sem texto local no momento da redação
+## Normas citadas (agora disponíveis no leitor)
 
-- Decreto 20.910/1932 (arts. 1º, 3º, 4º, 8º, 9º) e DL 4.597/1942, art. 2º: o decreto já está no leitor (`d20910`); conferir os artigos citados em e3-05.
-- Lei 6.830/1980 e Lei 11.419/2006: agora disponíveis no leitor (`l6830`, `l11419`); conferir os artigos citados em e4-07 e e4-09.
-- Lei 9.873/1999 (prescrição da ação punitiva federal) e sua aplicação aos processos ético-disciplinares dos conselhos: disponível no leitor (`l9873`); aplicação aos conselhos não é totalmente pacificada.
-- Lei 9.289/1996, art. 4º, parágrafo único (custas na Justiça Federal); Lei 13.043/2014 (fim da competência delegada em execuções fiscais federais); Lei 10.259/2001, art. 17, § 1º (RPV de 60 salários mínimos); DL 968/1969; Lei 6.839/1980, art. 1º; Lei 13.140/2015; Lei 12.506/2011; Lei 8.036/1990; Lei 4.090/1962; Lei 11.788/2008; Lei 5.584/1970; Lei 14.133/2021, arts. 96, § 1º, III, 107, 117, 121, §§ 2º e 3º, 137, § 3º, II, 147, 151 e 156, III (a Lei 14.133 está no leitor; conferir).
-- Resolução CD/ANPD 15/2024 (prazo de 3 dias úteis para comunicar incidente): citada de memória em e6-05.
-- Código de Processo Ético do Cofen: citado como "Res. Cofen 370/2010 e alterações (conferir a resolução vigente)"; interdição ética sem número de resolução; decreto de 2024 que substituiu o Decreto 9.191/2017 sem número.
+Em 27/11/2026 o leitor passou a ter 65 normas na íntegra. Entraram: Decreto-Lei 200/1967; Leis 13.300/2016, 9.507/1997, 4.717/1965, 7.347/1985, 8.080/1990, 8.142/1990, 13.303/2016, 13.874/2019, 13.460/2017, 6.839/1980, 9.289/1996, 10.259/2001, 13.140/2015, 8.036/1990, 4.090/1962, 4.749/1965, 605/1949, 12.506/2011, 11.788/2008, 5.584/1970; Decretos 9.830/2019, 11.129/2022, 12.002/2024 e Decreto-Lei 779/1969; Resoluções Cofen 726/2023 (Regimento Interno, texto consolidado da página do Cofen), 751/2024 (organograma, com o anexo de atribuições das unidades, versão 16.0 de maio de 2024, anterior às Res. 780/2025 e 794/2025), 507/2016 (Código de Ética dos Empregados), 564/2017 (Código de Ética dos Profissionais) e 706/2022 (Código de Processo Ético, alterada pela Res. 758/2024). Os artigos citados nos resumos (e3-05, e4-07, e4-09, e6-05, e7) devem ser conferidos contra esses textos.
+
+Ainda sem texto local: Lei 13.043/2014 (lei alteradora; o efeito já está na Lei 6.830 compilada); DL 968/1969 (não localizado no Planalto); Resolução CD/ANPD 15/2024 (prazo de 3 dias úteis para comunicar incidente, citada de memória em e6-05); Resolução Cofen 370/2010 (revogada pela Res. 706/2022: os resumos que ainda a citam devem passar a citar a 706/2022).
 
 ## Emendas e leis recentes incorporadas a partir do texto compilado
 

@@ -63,7 +63,7 @@ ROTA.add({
       tit: "Contratos, convênios e termos aditivos",
       sub: "Cláusulas obrigatórias do art. 92 da Lei 14.133/2021, alterações, aditivos e apostilamento no Coren",
       tags: "contrato administrativo clausulas necessarias art 92 lei 14133 termo aditivo apostila art 136 alteracao art 124 125 convenio art 184 decreto 6170 prerrogativas art 104 formalizacao art 95 duracao art 105 106 107",
-      leis: ["l14133", "l9784"],
+      leis: ["l14133", "l9784", "l11788"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>O Coren contrata sob a <b>Lei 14.133/2021</b> (art. 1º: alcança autarquias). O advogado redige e revisa minutas de <b>contrato</b>, <b>termo aditivo</b> e <b>convênio</b>, verificando as <b>cláusulas necessárias do art. 92</b>, o foro da sede (art. 92, § 1º), as prerrogativas do art. 104, os limites de alteração dos arts. 124 a 126 (25% e 50%), a forma escrita (art. 95) e a publicação no PNCP (art. 94). Variações de reajuste e empenho não exigem aditivo: bastam <b>apostilas</b> (art. 136). Convênios seguem o art. 184 e, quando há transferência federal, o Decreto 6.170/2007.</p>
@@ -104,7 +104,7 @@ ROTA.add({
       tit: "Minutas de atos normativos e técnica legislativa",
       sub: "LC 95/1998 aplicada às resoluções do Cofen e aos regimentos dos Corens",
       tags: "tecnica legislativa lc 95 1998 artigo paragrafo inciso alinea item ementa epigrafe preambulo clausula de vigencia revogacao expressa nr consolidacao resolucao cofen minuta ato normativo decreto 9191",
-      leis: ["l5905", "lindb"],
+      leis: ["l5905", "lindb", "l13874"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>A <b>Lei Complementar 95/1998</b> (alterada pela LC 107/2001) regula a elaboração, redação, alteração e consolidação das leis (CF, art. 59, p. único) e aplica-se, <b>no que couber</b>, aos decretos e demais atos normativos (art. 1º, p. único), inclusive às <b>resoluções do Cofen</b> e aos regimentos. Regras-chave: três partes do ato (preliminar, normativa e final); o <b>artigo</b> é a unidade básica; numeração <b>ordinal até o nono</b> e cardinal a partir do 10; parágrafos com o sinal § (parágrafo único por extenso); incisos em algarismos romanos, alíneas em letras minúsculas, itens em algarismos arábicos; cláusula de <b>vigência</b> expressa; <b>revogação expressa</b>, nunca genérica; alteração por nova redação com a sigla "(NR)". O art. 18 dispõe que defeito formal não autoriza descumprimento da norma.</p>
@@ -136,7 +136,7 @@ ROTA.add({
 <li>Art. 1º com objeto e âmbito; um assunto por artigo; definições em artigo próprio.</li>
 <li>Disposições transitórias, prazo de adaptação (vacância razoável), cláusula de vigência e revogação expressa das resoluções anteriores.</li>
 <li>Publicação no Diário Oficial da União e no sítio do Cofen; análise de impacto regulatório quando exigida (Lei 13.874/2019, art. 5º, para a Administração federal, no que couber).</li>
-<li>No Executivo federal, o padrão é o decreto sobre elaboração de atos normativos (Decreto 9.191/2017, substituído por decreto de 2024; conferir número), que detalha estrutura, exposição de motivos e consulta pública.</li></ol>
+<li>No Executivo federal, o padrão é o decreto sobre elaboração de atos normativos (Decreto 12.002/2024, que substituiu o Decreto 9.191/2017), que detalha estrutura, exposição de motivos e consulta pública.</li></ol>
 
 <div class="pega"><span class="ref">Pegadinha Quadrix</span>Numeração: artigos e parágrafos são <b>ordinais até o nono</b> e cardinais a partir do 10 (Art. 10, não Art. 10º). Incisos em <b>romanos</b>, alíneas em <b>letras minúsculas</b>, itens em <b>arábicos</b>. Trocar essas correspondências é a pegadinha mais comum.</div>
 <div class="pega"><span class="ref">Pegadinha Quadrix</span>Cláusula "entra em vigor na data de sua publicação" é reservada a leis de <b>pequena repercussão</b> (art. 8º). Revogação deve ser <b>expressa</b> (art. 9º): a cláusula "revogam-se as disposições em contrário" <b>não</b> atende à LC 95. É <b>vedada</b> a renumeração de artigos em alteração (art. 12, III, b).</div>
@@ -365,7 +365,7 @@ ROTA.add({
       tit: "Fundamentação legal, doutrinária e jurisprudencial",
       sub: "Hierarquia das fontes, uso de precedentes vinculantes, citação correta e os deveres de motivação do CPC e da LINDB",
       tags: "fundamentacao legal doutrinaria jurisprudencial hierarquia fontes precedentes vinculantes art 927 cpc art 489 motivacao lindb art 20 art 30 sumula vinculante tema repercussao geral repetitivo citacao abnt distinguishing overruling",
-      leis: ["cpc", "lindb", "cf88"],
+      leis: ["cpc", "lindb", "cf88", "rc564", "rc706"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Fundamentar é mostrar <b>por que</b> a conclusão decorre das fontes: primeiro a <b>lei</b> (Constituição, leis, decretos, resoluções do Cofen), depois a <b>jurisprudência</b> (prioridade para precedentes <b>vinculantes</b> do art. 927 do CPC: controle concentrado, súmulas vinculantes, repercussão geral, repetitivos, IRDR, súmulas do STF e STJ) e, por fim, a <b>doutrina</b> (autoridade persuasiva, não vinculante). O art. 489, § 1º, do CPC e os arts. 20 a 30 da LINDB fixam o padrão mínimo de motivação, que vale para decisões administrativas por analogia e pela Lei 9.784, art. 50. Citar errado ou citar sem aplicar é o erro que a prova discursiva mais pune.</p>

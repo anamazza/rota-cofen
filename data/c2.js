@@ -18,7 +18,7 @@ ROTA.add({
       tit: "Supremacia da Constituição e hierarquia das normas",
       sub: "Onde cada norma do dia a dia do Conselho se encaixa na pirâmide",
       tags: "supremacia hierarquia pirâmide normativa constituição emenda lei complementar lei ordinária decreto resolução cofen legalidade tratados",
-      leis: ["cf88", "l5905", "l12514"],
+      leis: ["cf88", "l5905", "l12514", "rc726", "rc751", "rc507"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>A Constituição é a norma suprema: toda lei, decreto e resolução retira dela a validade e não pode contrariá-la. A supremacia é <b>formal</b> (decorre da rigidez: alteração só por emenda, art. 60) e <b>material</b> (conteúdo fundamental). Abaixo da Constituição vêm as leis (complementares, ordinárias, delegadas, medidas provisórias, decretos legislativos e resoluções do Congresso, art. 59) e, abaixo delas, os atos infralegais: decretos regulamentares, portarias e as <b>Resoluções do Cofen</b>. Para a prova de noções, o essencial é classificar corretamente cada ato e saber o que acontece quando um contraria o outro.</p>
@@ -90,7 +90,7 @@ ROTA.add({
       tit: "Direitos e garantias fundamentais: individuais, coletivos e sociais",
       sub: "O art. 5º que cai na prova, os remédios em uma tabela e os direitos sociais dos arts. 6º e 7º",
       tags: "direitos fundamentais individuais coletivos sociais art 5 art 6 art 7 remédios habeas corpus mandado de segurança habeas data mandado de injunção ação popular contraditório ampla defesa legalidade",
-      leis: ["cf88"],
+      leis: ["cf88", "l13300", "l9507", "l4717", "l12506"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>O Título II organiza os direitos em cinco capítulos: individuais e coletivos (art. 5º), sociais (arts. 6º a 11), nacionalidade (12 e 13), políticos (14 a 16) e partidos (17). As normas de direitos fundamentais têm <b>aplicação imediata</b> (art. 5º, § 1º) e o rol <b>não é taxativo</b> (§ 2º). Para o advogado de conselho, os incisos mais aplicados são a legalidade (II), a liberdade profissional (XIII), o acesso à informação (XXXIII), petição e certidões sem taxa (XXXIV), inafastabilidade da jurisdição (XXXV), devido processo (LIV) e contraditório e ampla defesa também no processo administrativo (LV).</p>
@@ -213,7 +213,7 @@ ROTA.add({
       tit: "Funções essenciais à Justiça",
       sub: "MP, Advocacia Pública, Advocacia e Defensoria em comparação",
       tags: "funções essenciais à justiça ministério público advocacia pública agu defensoria pública advogado art 133 princípios institucionais pgr",
-      leis: ["cf88", "l8906"],
+      leis: ["cf88", "l8906", "l7347"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>O Capítulo IV do Título IV reúne quatro instituições que não são Poderes, mas sem as quais a Justiça não funciona: <b>Ministério Público</b> (arts. 127 a 130-A), <b>Advocacia Pública</b> (arts. 131 e 132), <b>Advocacia</b> (art. 133) e <b>Defensoria Pública</b> (arts. 134 e 135). Para a prova de noções, basta dominar o quadro comparativo e quatro ou cinco literalidades.</p>
@@ -249,7 +249,7 @@ ROTA.add({
       tit: "Controle da Administração Pública",
       sub: "Controle interno, externo (Legislativo e TCU), judicial e social; autotutela, SV 3 e SV 473",
       tags: "controle da administração interno externo legislativo tribunal de contas tcu judicial social autotutela súmula 473 súmula vinculante 3 lei 9784 decadência mandado de segurança ação popular improbidade",
-      leis: ["cf88", "l9784", "l12527", "l8429"],
+      leis: ["cf88", "l9784", "l12527", "l8429", "l9507", "l4717", "l7347"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Controle da Administração é o conjunto de mecanismos pelos quais a própria Administração, os outros Poderes e a sociedade fiscalizam a legalidade, a legitimidade e a economicidade da atuação administrativa. Classifica-se pelo <b>órgão</b> (interno, externo, popular), pelo <b>momento</b> (prévio, concomitante, posterior), pela <b>natureza</b> (legalidade e mérito) e pela <b>iniciativa</b> (de ofício ou provocado). Os conselhos de fiscalização profissional, como autarquias federais, sofrem todos esses controles: autotutela interna, TCU, Judiciário, MPF e controle social via LAI.</p>
@@ -291,7 +291,7 @@ ROTA.add({
       tit: "Relação entre Poderes e órgãos de controle",
       sub: "Freios e contrapesos na prática: TCU, CNJ, CNMP, CPI, MP e Judiciário",
       tags: "freios e contrapesos relação entre poderes tcu cnj cnmp cpi ministério público judiciário controle de políticas públicas sustação veto impeachment reserva do possível",
-      leis: ["cf88"],
+      leis: ["cf88", "l7347"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Independência e harmonia (art. 2º) significam que cada Poder controla os outros sem lhes usurpar a função. A Constituição distribui esses controles em dispositivos específicos e cria <b>órgãos de controle</b> que não são Poderes: TCU (auxilia o Legislativo), CNJ (controle administrativo do Judiciário), CNMP (do MP) e o próprio Ministério Público (fiscal da lei). A prova de noções pede que se identifique quem controla quem e por qual instrumento.</p>
@@ -329,7 +329,7 @@ ROTA.add({
       tit: "Ordem social: saúde (arts. 196 a 200)",
       sub: "Direito de todos e dever do Estado; SUS, diretrizes, financiamento, iniciativa privada e competências",
       tags: "saúde art 196 197 198 199 200 sus direito de todos dever do estado relevância pública descentralização atendimento integral participação da comunidade financiamento percentuais mínimos iniciativa privada complementar piso enfermagem ec 124 lei 8080 lei 8142 lc 141 tema 793",
-      leis: ["cf88", "l7498", "l5905"],
+      leis: ["cf88", "l7498", "l5905", "l8080", "l8142"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Saúde é <b>direito de todos e dever do Estado</b> (art. 196), garantido por políticas que reduzam o risco de doença e assegurem <b>acesso universal e igualitário</b>. As ações e serviços de saúde são de <b>relevância pública</b> (art. 197). Integram uma <b>rede regionalizada e hierarquizada</b>, o <b>SUS</b>, com três diretrizes clássicas (descentralização com direção única, atendimento integral com prioridade preventiva, participação da comunidade) e uma quarta, incluída pela EC 140/2026 (atuação obrigatória de agentes comunitários de saúde e de combate às endemias). A iniciativa privada atua de forma <b>complementar</b> (art. 199). O art. 200 lista as competências do SUS, entre elas <b>ordenar a formação de recursos humanos na área de saúde</b>, ponte direta com os conselhos profissionais.</p>

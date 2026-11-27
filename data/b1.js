@@ -495,7 +495,7 @@ ROTA.add({
       tit: "Pontuação",
       sub: "Vírgula, ponto e vírgula, dois-pontos, travessão, aspas, parênteses e reticências",
       tags: "pontuacao virgula ponto e virgula dois pontos travessao aspas parenteses aposto vocativo adjunto deslocado oracao adjetiva",
-      leis: [],
+      leis: ["rc751"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>A pontuação da norma-padrão segue a <b>sintaxe</b>, não a respiração. As proibições fortes: não separar com vírgula <b>sujeito e verbo</b> nem <b>verbo e complemento</b> (ordem direta). As obrigações: isolar <b>aposto</b>, <b>vocativo</b>, <b>oração adjetiva explicativa</b>, <b>adjuntos adverbiais deslocados longos</b>, <b>conjunções deslocadas</b> e <b>termos de enumeração</b>. A banca pergunta se a inserção ou retirada de uma vírgula 'prejudica a correção gramatical' ou 'altera o sentido'.</p>
@@ -592,7 +592,7 @@ ROTA.add({
       tit: "Redação oficial: Manual de Redação da Presidência da República",
       sub: "Atributos, padrão ofício, pronomes de tratamento, fechos, e-mail institucional",
       tags: "redacao oficial manual de redacao presidencia padrao oficio pronomes de tratamento vossa excelencia vossa senhoria fecho respeitosamente atenciosamente impessoalidade memorando aviso exposicao de motivos email",
-      leis: [],
+      leis: ["d12002", "l8036"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>O <b>Manual de Redação da Presidência da República</b> (3ª edição, 2018) fixa os atributos da redação oficial: <b>clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização, uso da norma-padrão</b>. A edição de 2018 unificou ofício, aviso e memorando no <b>padrão ofício</b> (todos passam a se chamar 'ofício'), extinguiu o uso de 'Digníssimo' e 'Ilustríssimo', e recomendou apenas dois fechos: <b>Respeitosamente</b> (autoridades de hierarquia superior, inclusive o Presidente da República) e <b>Atenciosamente</b> (mesma hierarquia, inferior ou particulares).</p>

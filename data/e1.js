@@ -174,7 +174,7 @@ ROTA.add({
       tit: "Direitos e garantias fundamentais: individuais, coletivos, remédios constitucionais e direitos sociais",
       sub: "Art. 5º, HC, MS, MI, HD, ação popular e os direitos sociais dos arts. 6º e 7º",
       tags: "direitos fundamentais garantias habeas corpus mandado de segurança mandado de injunção habeas data ação popular direitos sociais gerações dimensões art 5 art 6 art 7 lei 12016 lei 13300 lei 9507 remédios constitucionais",
-      leis: ["cf88", "l13146"],
+      leis: ["cf88", "l13146", "l13300", "l9507", "l4717"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>O Título II (arts. 5º a 17) contém direitos individuais e coletivos, sociais, de nacionalidade e políticos. Direitos são bens jurídicos protegidos; garantias são instrumentos de proteção. Os <b>remédios constitucionais</b> (HC, MS, MI, HD e ação popular) são garantias instrumentais. Os direitos fundamentais têm aplicação imediata (art. 5º, § 1º), são <b>relativos</b> (podem colidir e ceder diante de outros) e <b>irrenunciáveis</b>, e o rol do art. 5º <b>não é taxativo</b> (§ 2º). Pessoas jurídicas, inclusive as autarquias como o Cofen, podem ser titulares de alguns direitos (devido processo, propriedade, MS).</p>
@@ -317,7 +317,7 @@ ROTA.add({
       tit: "Funções essenciais à Justiça: Ministério Público e Advocacia Pública",
       sub: "Arts. 127 a 135: princípios, garantias, vedações, PGR, AGU e procuradorias",
       tags: "ministério público princípios institucionais unidade indivisibilidade independência funcional procurador-geral da república garantias vedações advocacia pública agu procuradoria defensoria advogado art 133 cnmp",
-      leis: ["cf88", "l8906"],
+      leis: ["cf88", "l8906", "l7347"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>O Capítulo IV do Título IV trata do <b>Ministério Público</b> (arts. 127 a 130-A), da <b>Advocacia Pública</b> (arts. 131 e 132), da <b>Advocacia</b> (art. 133) e da <b>Defensoria Pública</b> (arts. 134 e 135). O MP defende a ordem jurídica, o regime democrático e os interesses sociais e individuais indisponíveis; a Advocacia Pública representa judicialmente e assessora os entes federados. Os conselhos de fiscalização profissional não são representados pela AGU: mantêm <b>procuradorias jurídicas próprias</b>, com advogados empregados, exatamente o cargo deste concurso.</p>

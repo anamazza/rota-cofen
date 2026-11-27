@@ -17,7 +17,7 @@ ROTA.add({
       tit: "LINDB: vigência, revogação, integração e conflito de leis",
       sub: "Decreto-Lei 4.657/1942, inclusive os arts. 20 a 30 sobre segurança jurídica no direito público",
       tags: "lindb vigencia vacatio legis revogacao repristinacao analogia costumes principios gerais direito adquirido ato juridico perfeito coisa julgada domicilio lex rei sitae seguranca juridica erro grosseiro consequencialismo regime de transicao compromisso",
-      leis: ["lindb", "cf88"],
+      leis: ["lindb", "cf88", "d9830"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>A LINDB (Decreto-Lei 4.657/1942, renomeada pela Lei 12.376/2010) é a norma sobre normas: diz quando a lei começa a valer, como se revoga, como o juiz preenche lacunas e qual lei se aplica quando há conflito no tempo ou no espaço. Desde a Lei 13.655/2018, os arts. 20 a 30 trazem regras de <b>segurança jurídica na aplicação do direito público</b>, que vinculam as esferas administrativa, controladora e judicial e são indispensáveis ao advogado de uma autarquia como o Cofen.</p>
@@ -72,7 +72,7 @@ ROTA.add({
       tit: "Pessoas naturais e jurídicas",
       sub: "Personalidade, capacidade, direitos da personalidade, domicílio, associações, fundações e sociedades",
       tags: "pessoa natural nascituro capacidade incapacidade emancipacao direitos da personalidade nome imagem pessoa juridica autarquia direito publico associacao fundacao sociedade desconsideracao domicilio necessario servidor cofen coren",
-      leis: ["cc", "l5905"],
+      leis: ["cc", "l5905", "l6839"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Toda pessoa é capaz de direitos e deveres (CC, art. 1º). A personalidade da pessoa natural começa com o nascimento com vida, resguardados desde a concepção os direitos do nascituro (art. 2º). Após o Estatuto da Pessoa com Deficiência (Lei 13.146/2015), só são <b>absolutamente incapazes os menores de 16 anos</b>. As pessoas jurídicas dividem-se em de direito público (União, Estados, DF, Territórios, Municípios, <b>autarquias</b> e demais entidades de caráter público criadas por lei) e de direito privado (associações, sociedades, fundações, organizações religiosas, partidos políticos e empreendimentos de economia solidária). O Cofen e os Corens constituem, em conjunto, uma autarquia (Lei 5.905/1973, art. 1º) e por isso são pessoas jurídicas de direito público interno (CC, art. 41, IV).</p>

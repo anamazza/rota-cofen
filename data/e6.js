@@ -14,7 +14,7 @@ ROTA.add({
       tit: "Ética na função pública e princípios da administração",
       sub: "Art. 37 da CF, moralidade, Decreto 1.171/1994, conflito de interesses e nepotismo",
       tags: "etica funcao publica principios legalidade impessoalidade moralidade publicidade eficiencia decreto 1171 codigo de etica conflito de interesses nepotismo sumula vinculante 13 cofen coren",
-      leis: ["cf88", "l9784"],
+      leis: ["cf88", "l9784", "l4717", "rc507"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>A ética na função pública não é um apêndice da legalidade: é um dever jurídico autônomo. A CF/88 impõe à administração direta e indireta de todos os Poderes os princípios da <b>legalidade, impessoalidade, moralidade, publicidade e eficiência</b> (art. 37, caput) e pune a improbidade com suspensão dos direitos políticos, perda da função, indisponibilidade dos bens e ressarcimento (art. 37, § 4º). A Lei 9.784/1999 traduz esses princípios em critérios processuais (art. 2º) e o Decreto 1.171/1994 fixa as regras deontológicas do servidor do Executivo federal. No Sistema Cofen/Corens, autarquias federais corporativas, esses deveres alcançam conselheiros (agentes honoríficos) e empregados celetistas, que ainda se submetem ao Código de Ética dos Empregados Públicos (Resolução Cofen 507/2016, estudada no bloco C1).</p>
@@ -130,7 +130,7 @@ ROTA.add({
       tit: "Processo administrativo federal: Lei 9.784/1999",
       sub: "Princípios, direitos e deveres do administrado, competência, impedimento, prazos, motivação, anulação, revogação e recursos",
       tags: "processo administrativo lei 9784 direitos deveres administrado competencia delegacao avocacao impedimento suspeicao motivacao decadencia cinco anos recurso dez dias tres instancias revisao cofen coren",
-      leis: ["l9784", "cf88"],
+      leis: ["l9784", "cf88", "rc726", "rc507", "rc706"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>A Lei 9.784/1999 fixa normas básicas do processo administrativo na Administração federal direta e indireta, inclusive órgãos do Legislativo e do Judiciário no desempenho de função administrativa (art. 1º). Aplica-se <b>subsidiariamente</b> aos processos regidos por lei própria (art. 69), como o processo ético-disciplinar dos profissionais de enfermagem (Código de Processo Ético do Cofen) e o PAD dos empregados (Resolução Cofen 507/2016). O Cofen e os Corens, autarquias federais, estão diretamente submetidos à lei; o Regimento Interno do Cofen (Res. 726/2023) prevê, por exemplo, recurso em 15 dias, mas a regra geral da lei é 10 dias.</p>
@@ -242,7 +242,7 @@ ROTA.add({
       tit: "Proteção de dados pessoais: LGPD (Lei 13.709/2018)",
       sub: "Fundamentos, princípios, bases legais, dados sensíveis, direitos do titular, tratamento pelo poder público, encarregado, ANPD e sanções",
       tags: "lgpd lei 13709 dados pessoais sensiveis bases legais consentimento politicas publicas direitos do titular controlador operador encarregado anpd agencia sancoes multa 2 por cento 50 milhoes poder publico art 23 uso compartilhado cofen coren",
-      leis: ["l13709", "l12527", "l9784"],
+      leis: ["l13709", "l12527", "l9784", "l9507"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>A LGPD disciplina o tratamento de dados pessoais, em meios físicos ou digitais, por pessoa natural ou jurídica, de direito público ou privado, para proteger liberdade, privacidade e livre desenvolvimento da personalidade (art. 1º). Suas normas gerais são de interesse nacional (parágrafo único), e a proteção de dados é direito fundamental expresso (CF, art. 5º, LXXIX, EC 115/2022). O Cofen e os Corens tratam dados de milhões de profissionais inscritos, inclusive dados sensíveis (saúde, biometria da carteira, processos éticos): são <b>controladores</b> e devem observar o capítulo do poder público (arts. 23 a 30), indicar encarregado e publicar as hipóteses de tratamento. A autoridade nacional, criada como órgão da Presidência (ANPD), foi transformada em <b>Agência Nacional de Proteção de Dados</b>, entidade da administração indireta (MP 1.317/2025, convertida na Lei 15.352/2026).</p>

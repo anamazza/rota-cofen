@@ -108,7 +108,7 @@ ROTA.add({
       tit: "Sujeitos do processo: partes, procuradores, juiz, MP e Fazenda Pública",
       sub: "Capacidade, deveres, honorários, litisconsórcio, intervenção de terceiros e as prerrogativas da Fazenda Pública aplicadas aos conselhos",
       tags: "partes capacidade procuracao honorarios art 85 fazenda publica prazo em dobro intimacao pessoal art 183 remessa necessaria preparo litisconsorcio intervencao terceiros ministerio publico art 178 juiz impedimento suspeicao amicus curiae tema 877 precatorio custas lei 9289",
-      leis: ["cpc", "cf88", "l8906"],
+      leis: ["cpc", "cf88", "l8906", "l9289"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>Sujeitos do processo são as partes (autor e réu, com seus procuradores), o juiz e seus auxiliares, o Ministério Público, a Advocacia Pública e a Defensoria Pública, além dos terceiros intervenientes. O ponto de maior incidência para o cargo de Advogado do Cofen é o regime da <b>Fazenda Pública em juízo</b>: as autarquias gozam de prazo em dobro e intimação pessoal (art. 183), remessa necessária (art. 496), dispensa de preparo (art. 1.007, § 1º), honorários escalonados (art. 85, § 3º) e pagamento de despesas ao final (art. 91). Mas há peculiaridades dos conselhos profissionais: não se submetem ao regime de precatórios (STF, Tema 877) e não têm isenção de custas na Justiça Federal (Lei 9.289/1996, art. 4º, parágrafo único).</p>
@@ -315,7 +315,7 @@ ROTA.add({
       tit: "Cumprimento de sentença e execução fiscal de anuidades",
       sub: "Cumprimento definitivo e provisório, obrigação de pagar contra a Fazenda Pública (precatório e RPV), Tema 877 do STF e a Lei 6.830/1980 na cobrança dos conselhos",
       tags: "cumprimento de sentenca art 523 multa 10% impugnacao art 525 fazenda publica art 534 art 535 precatorio rpv tema 877 conselhos nao precatorio execucao fiscal lei 6830 cda embargos 30 dias anuidades lei 12514 art 8 sumula 66 sumula 189 sumula 392 sumula 393 prescricao intercorrente art 40",
-      leis: ["cpc", "cf88", "l12514"],
+      leis: ["cpc", "cf88", "l12514", "l10259"],
       body: `
 <h4>Em 1 minuto</h4>
 <p>O cumprimento de sentença é a fase de efetivação do título judicial (art. 515), nos mesmos autos e a requerimento do exequente (art. 513, § 1º). Para quantia certa, o executado é intimado a pagar em <b>15 dias</b>, sob pena de multa de 10% e honorários de 10% (art. 523), e pode impugnar em outros 15 dias (art. 525). Contra a <b>Fazenda Pública</b> não há multa nem penhora: ela impugna em 30 dias e paga por <b>precatório</b> ou <b>requisição de pequeno valor</b> (arts. 534 e 535; CF, art. 100). Os conselhos profissionais, contudo, <b>não se submetem a precatórios</b> (STF, Tema 877). Para cobrar suas anuidades, o Coren usa a <b>execução fiscal</b> da Lei 6.830/1980, respeitado o piso do art. 8º da Lei 12.514/2011.</p>
